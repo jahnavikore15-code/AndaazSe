@@ -228,7 +228,7 @@ npm run dev
 
 Open the local URL displayed in your terminal, usually:
 
-http://localhost:5173
+http://localhost:5174
 
 ## ☁️ AWS Integration
 
@@ -268,9 +268,7 @@ These integrations are planned for the AWS-enabled version. Local mock functiona
 
 ## 🌐 Project Links
 
-**Live Demo:** Add your deployed URL here.
-
-**GitHub Repository:** Add your public GitHub repository URL here.
+**GitHub Repository:** 
 
 **Demo Video:** Add your project demonstration video here.
 
