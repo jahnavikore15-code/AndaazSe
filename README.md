@@ -270,7 +270,7 @@ These integrations are planned for the AWS-enabled version. Local mock functiona
 
 **GitHub Repository:** 
 
-**Demo Video:** Add your project demonstration video here.
+**Demo Video:** 
 
 **API Documentation:** `http://127.0.0.1:8000/docs` (local development).
 
