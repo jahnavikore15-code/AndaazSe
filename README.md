@@ -268,9 +268,9 @@ These integrations are planned for the AWS-enabled version. Local mock functiona
 
 ## 🌐 Project Links
 
-**GitHub Repository:** 
+**GitHub Repository:** https://github.com/jahnavikore15-code/AndaazSe
 
-**Demo Video:** 
+**Demo Video:** https://youtu.be/UphByVMjC24?si=2OZiWkHryNTwOwp6
 
 **API Documentation:** `http://127.0.0.1:8000/docs` (local development).
 
